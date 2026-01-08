@@ -1,0 +1,146 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    background: #e8f8fb;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+.cv-container {
+    background: white;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0;
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho */
+
+.topo {
+    background: #a2e6ef;
+    padding: 5px 0px;
+    display: block;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.foto-wrapper {
+    flex-shrink: 0;
+    }
+
+.foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    top: 25px;
+}
+
+.info-header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.titulo {
+    margin: 6px 0 10px;
+    font-size: 15px;
+}
+
+.contactos-header p {
+    margin: 2px 0;
+    font-size: 14px;
+}
+
+/* Navegação */
+ 
+.navegacao {
+  background-color: #34495e;
+  padding: 1rem;
+}
+.navegacao ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex; /* ativa um Flex Container*/
+  justify-content: center;
+  gap: 2rem;
+}
+.navegacao a {
+  color: white;
+  text-decoration: none;
+}
+.navegacao a:hover {
+  text-decoration: underline;
+  color: rgb(94, 18, 209);
+  background: yellow;
+  font-size: 1.5rem;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    padding: 30px;
+}
+
+.secao {
+    margin-bottom: 30px;
+}
+
+.secao h2 {
+    font-size: 20px;
+    border-bottom: 2px solid #bde6ec;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+.secao h3 {
+    font-size: 15px;
+    margin: 10px 0 6px;
+    color: #333;
+}
+
+.secao p,
+.secao li {
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.item-exp {
+    margin-bottom: 20px;
+}
+
+.empresa {
+    font-weight: 600;
+}
+
+.data {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Skills */
+
+.skills-grupo {
+    margin-bottom: 15px;
+}
+
+.skills-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    background: #d6f3f7;
+    border: 1px solid #bde6ec;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+
